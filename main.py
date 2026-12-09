@@ -8,7 +8,7 @@ import os
 
 # Joint draft, pooled candidates: the landlord excuse was kept -
 # sayable out loud, one specific human detail, and the
-# understatement lands it.
+# understatement lands it. Final check: 119 of 140 chars, one line.
 APOLOGY = "I got trapped in a 45-minute conversation with my landlord about his sourdough starter "
 CAUSE = "and lost the will "
 PUNCHLINE = "to open Excel."
