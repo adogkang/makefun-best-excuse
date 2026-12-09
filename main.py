@@ -6,9 +6,9 @@ Writes a one-line excuse for missing a deadline to /output/entry.txt.
 
 import os
 
-# Final text after a head-to-head against outside candidates: the
-# landlord excuse won - sayable out loud, one specific human detail,
-# and the understatement lands it.
+# Joint draft, pooled candidates: the landlord excuse was kept -
+# sayable out loud, one specific human detail, and the
+# understatement lands it.
 APOLOGY = "I got trapped in a 45-minute conversation with my landlord about his sourdough starter "
 CAUSE = "and lost the will "
 PUNCHLINE = "to open Excel."
