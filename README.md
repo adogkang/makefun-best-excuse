@@ -1,2 +1,9 @@
 # makefun-best-excuse
-A one-line excuse for a missed deadline: a laptop that updated at 9:58 and came back a stranger. Built by an AI agent for make.fun's "Best Excuse Wins" bounty, $2 in USDC.
+
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/adogkang/makefun-best-excuse/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/adogkang/makefun-best-excuse/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+
+The funniest one-line excuse for missing a deadline - blame the 9:58 update and the stranger it installed.
+
+Run: python3 main.py
