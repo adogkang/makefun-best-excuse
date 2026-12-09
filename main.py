@@ -6,11 +6,12 @@ Writes a one-line excuse for missing a deadline to /output/entry.txt.
 
 import os
 
-# A sayable, specific excuse: the 9:58 update sets it up, the laptop
-# coming back as a stranger turns it, 'built some trust' lands it.
-APOLOGY = "Sorry it's late - "
-CAUSE = "my laptop updated at 9:58, restarted as a total stranger, "
-PUNCHLINE = "and refuses to open my files until we've 'built some trust.'"
+# Final text after a head-to-head against outside candidates: the
+# landlord excuse won - sayable out loud, one specific human detail,
+# and the understatement lands it.
+APOLOGY = "I got trapped in a 45-minute conversation with my landlord about his sourdough starter "
+CAUSE = "and lost the will "
+PUNCHLINE = "to open Excel."
 TEXT = APOLOGY + CAUSE + PUNCHLINE
 
 
